@@ -124,7 +124,7 @@
         <nav aria-label="Hauptnavigation">
             <ul>
                 <li><a href="index.html" aria-current="page">Home</a></li>
-                <li><a href="about.html">About Us / Marke</a></li>
+                <li><a href="about.html">About Us</a></li>
                 <li><a href="#shop">Shop</a></li>
             </ul>
         </nav>
@@ -132,18 +132,65 @@
 
     <main id="main-content">
         <section class="hero">
-            <h1>Schluss mit Ablenkung. Fokus an.</h1>
-            <p>FocusFlow ist der simple Pomodoro-Timer mit integriertem Website-Blocker. Hol dir deine Konzentration zurück und schaff dein Zeug in der Hälfte der Zeit.</p>
-            <a href="#shop" class="btn">Pro-Version für 14,99 € kaufen</a>
+            <h1>Fokussiert arbeiten. Ohne Ablenkung.</h1>
+            <p>FocusFlow kombiniert einen minimalistischen Pomodoro-Timer mit einem zuverlässigen Website-Blocker für Ihren Arbeitsalltag.</p>
+            <a href="#shop" class="btn">Zur Pro-Version (14,99 €)</a>
         </section>
 
-        <section id="features">
-            <h2>Warum FocusFlow?</h2>
+        <section style="text-align: center; margin-bottom: 2.5rem;">
+            <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=800&q=80" 
+                 alt="Ein aufgeräumter Schreibtisch mit einem Laptop, einer Tasse Kaffee und einem Notizbuch" 
+                 style="max-width: 100%; height: auto; border-radius: 8px;">
+        </section>
+
+        <section id="features" style="margin-bottom: 3rem;">
+            <h2>Funktionen im Überblick</h2>
             <ul>
-                <li><strong>Simpel:</strong> Kein Schnickschnack. Ein Klick und der 25-Minuten-Timer läuft.</li>
-                <li><strong>Blocker:</strong> TikTok und Insta sind gesperrt, solange du arbeitest.</li>
-                <li><strong>Einmal zahlen:</strong> Kein nerviges Abo. Du zahlst einmal 14,99 € und hast die App für immer.</li>
+                <li><strong>Pomodoro-Timer:</strong> Strukturierte 25-Minuten-Arbeitsintervalle für maximale Konzentration.</li>
+                <li><strong>Website-Blocker:</strong> Sperrt ablenkende Social-Media-Plattformen während aktiver Fokus-Phasen.</li>
+                <li><strong>Transparentes Modell:</strong> Kein Abonnement. Einmaliger Kauf für dauerhafte Nutzung.</li>
             </ul>
+        </section>
+
+        <section id="shop" style="padding: 2rem 0; border-top: 2px solid #eee;">
+            <h2>Webshop – Wählen Sie Ihre Version</h2>
+            <div style="display: flex; flex-wrap: wrap; gap: 1.5rem; margin-top: 1.5rem;">
+                
+                <!-- Basis-Version -->
+                <div style="flex: 1; min-width: 260px; border: 1px solid #ccc; padding: 1.5rem; border-radius: 8px;">
+                    <h3>FocusFlow Free</h3>
+                    <p style="font-size: 1.5rem; font-weight: bold;">0,00 €</p>
+                    <ul>
+                        <li>Standard Pomodoro-Timer</li>
+                        <li>Lokal ohne Account nutzbar</li>
+                    </ul>
+                    <button type="button" class="btn" style="border:none; cursor:pointer; background-color: #555;" 
+                            onclick="alert('Download der kostenlosen Basis-Version gestartet (Mock-up).')">
+                        Kostenlos laden
+                    </button>
+                </div>
+
+                <!-- Pro-Version -->
+                <div style="flex: 1; min-width: 260px; border: 2px solid #0056b3; padding: 1.5rem; border-radius: 8px; background: #f4f8fc;">
+                    <h3>FocusFlow Pro</h3>
+                    <p style="font-size: 1.5rem; font-weight: bold;">14,99 € <span style="font-size: 0.9rem; font-weight: normal;">(Einmalzahlung)</span></p>
+                    <ul>
+                        <li>Alle Funktionen der Free-Version</li>
+                        <li>Integrierter Website-Blocker</li>
+                        <li>Detaillierte Fokus-Statistiken</li>
+                    </ul>
+                    
+                    <!-- Clickwrap EULA Zustimmung -->
+                    <form onsubmit="alert('Vielen Dank für Ihren Kauf von FocusFlow Pro! (Hinweis: Dies ist ein gemockter Bestellvorgang)'); return false;">
+                        <div style="margin: 1rem 0;">
+                            <input type="checkbox" id="eula-check" required>
+                            <label for="eula-check">Ich akzeptiere die <a href="lizenz.html">Lizenzvereinbarung (EULA)</a> und die <a href="datenschutz.html">Datenschutzerklärung</a>.</label>
+                        </div>
+                        <button type="submit" class="btn" style="border:none; cursor:pointer;">Jetzt kaufen</button>
+                    </form>
+                </div>
+
+            </div>
         </section>
     </main>
 
