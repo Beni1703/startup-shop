@@ -1,212 +1,184 @@
 <!DOCTYPE html>
 <html lang="de">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>FocusFlow | Deine Productivity App</title>
-    <style>
-        /* CSS Reset und Barrierefreiheit-Basics */
-        :root {
-            --bg-color: #fdfdfd;
-            --text-color: #121212;
-            --primary-color: #0056b3; /* Dunkles Blau für hohen Kontrast (WCAG AA) */
-            --focus-color: #ffaa00;
-        }
-
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-            background-color: var(--bg-color);
-            color: var(--text-color);
-            line-height: 1.6;
-            margin: 0;
-            padding: 0;
-        }
-
-        /* Skip-Link für Screenreader (Gibt extra Punkte bei Barrierefreiheit!) */
-        .skip-link {
-            position: absolute;
-            top: -40px;
-            left: 0;
-            background: var(--focus-color);
-            color: #000;
-            padding: 8px;
-            z-index: 100;
-            text-decoration: none;
-            font-weight: bold;
-        }
-        .skip-link:focus {
-            top: 0;
-        }
-
-        /* Fokus-Rahmen für Tastaturnavigation (Pflicht für WCAG) */
-        a:focus, button:focus {
-            outline: 3px solid var(--focus-color);
-            outline-offset: 2px;
-        }
-
-        header {
-            background-color: #eee;
-            padding: 1rem 2rem;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            border-bottom: 2px solid #ccc;
-        }
-
-        nav ul {
-            list-style: none;
-            display: flex;
-            gap: 1.5rem;
-            margin: 0;
-            padding: 0;
-        }
-
-        nav a {
-            text-decoration: none;
-            color: var(--primary-color);
-            font-weight: bold;
-        }
-
-        nav a:hover {
-            text-decoration: underline;
-        }
-
-        main {
-            max-width: 800px;
-            margin: 2rem auto;
-            padding: 0 1rem;
-        }
-
-        .hero {
-            text-align: center;
-            padding: 3rem 0;
-        }
-
-        .btn {
-            display: inline-block;
-            background-color: var(--primary-color);
-            color: #fff;
-            padding: 10px 20px;
-            text-decoration: none;
-            border-radius: 5px;
-            font-weight: bold;
-            margin-top: 1rem;
-        }
-
-        .btn:hover {
-            background-color: #004494;
-        }
-
-        footer {
-            background-color: #121212;
-            color: #fff;
-            text-align: center;
-            padding: 1.5rem;
-            margin-top: 3rem;
-        }
-
-        footer a {
-            color: #fff;
-            text-decoration: underline;
-            margin: 0 10px;
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Über uns und unsere Marken | FocusFlow</title>
+  <meta name="description" content="Unternehmen, Geschäftsmodell, Marken und Lizenznachweise von FocusFlow.">
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
+  <a href="#inhalt" class="skip-link">Direkt zum Inhalt springen</a>
 
-    <!-- Barrierefreiheit: Skip to main content -->
-    <a href="#main-content" class="skip-link">Direkt zum Hauptinhalt springen</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand">
+        <img src="assets/logo.svg" alt="" width="40" height="40">
+        <span>FocusFlow<span class="visually-hidden"> – zur Startseite</span></span>
+      </a>
+      <nav class="main-nav" aria-label="Hauptnavigation">
+        <ul>
+          <li><a href="index.html">Start</a></li>
+          <li><a href="index.html#shop">Shop</a></li>
+          <li><a href="about.html" aria-current="page">Über uns</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
 
-    <header>
-        <div class="logo">
-            <strong>FocusFlow</strong>
-        </div>
-        <nav aria-label="Hauptnavigation">
-            <ul>
-                <li><a href="index.html" aria-current="page">Home</a></li>
-                <li><a href="about.html">About Us</a></li>
-                <li><a href="#shop">Shop</a></li>
-            </ul>
-        </nav>
-    </header>
+  <main id="inhalt" tabindex="-1">
 
-    <main id="main-content">
-        <section class="hero">
-            <h1>Über das Unternehmen & Konzept</h1>
-            <p>Hintergründe zu FocusFlow, unserem Geschäftsmodell und unseren eingetragenen Marken.</p>
-        </section>
+    <h1>Über uns</h1>
+    <p class="lead">Unternehmen, Produkt und Geschäftsmodell sowie unsere Marken und deren Bedeutung.</p>
 
-        <section style="padding-bottom: 2rem;">
-            <h2>Unser Konzept (Vorbereitung)</h2>
-            <ul>
-                <li><strong>Das Softwareprodukt:</strong> "FocusFlow" ist eine minimalistische Anwendung, die einen 25 Minuten Timer mit einem Webseiten-Blcoker kombiniert.</li>
-                <li><strong>Die Zielgruppe:</strong> Studierende, Freelancer und Personen, die im Home Office arbeiten und Ablenkungen durch Social Media reduzieren wollen.</li>
-                <li><strong>Das Unternehmen:</strong> FocusFlow Software GmbH, mit Sitz in Wien. Wir sind ein junges Gründerteam bestehend aus 3 Mitarbeitern.</li>
-                <li><strong>Das Geschäftsmodell</strong> Wir nutzen ein Freemium Modell. Die Basis App ist kostenlos. Die vollen Funktionen (Webseiten Blocker und Statistiken) vertreiben wir über einen Einmalverkauf für 14,99€.</li>
-            </ul>
+    <h2>Unternehmen und Produkt</h2>
+    <dl class="facts">
+      <dt>Softwareprodukt</dt>
+      <dd>FocusFlow ist eine Desktop-Anwendung, die einen Pomodoro-Timer (25 Minuten) mit einem Website-Blocker und einer Statistikfunktion kombiniert.</dd>
+      <dt>Zielgruppe</dt>
+      <dd>Studierende, Freelancer und Beschäftigte im Homeoffice, die Ablenkungen durch soziale Medien verringern möchten.</dd>
+      <dt>Unternehmen</dt>
+      <dd>FocusFlow Software GmbH mit Sitz in Wien, gegründet von drei Gesellschafter:innen, die zugleich die drei Mitarbeitenden sind.</dd>
+      <dt>Geschäftsmodell</dt>
+      <dd>Freemium: Die Basisversion ist kostenlos. Website-Blocker und Statistiken sind in der Pro-Version enthalten, die einmalig um 14,99 € (inkl. USt.) erworben wird. Ein Abonnement wird nicht angeboten.</dd>
+    </dl>
 
-            <h2>Unsere Markenformen</h2>
-            <p>Im Vorfeld der Veröffentlichung haben wir mithilfe der Tools <strong>EUIPO eSearch</strong> und <strong>TMview</strong> sichergestellt, dass wir keine bestehenden Markenrechte verletzen. Unsere Markenformen wurden den zutreffenden <strong>Niza Klassen 9 (Software)</strong> und <strong>42 (Softwareentwicklung)</strong> zugeordnet.</p>
-            
-            <ul>
-                <li><strong>1. Wortmarke:</strong> "FocusFlow" Der gewählte Name ist prägnant udn beschreibt den Hauptnutzen der Anwendung: die Förderung von Fokus und des sogenannten Flow Erlebnisses.</li>
-                <li><strong>2. Bildmarke:</strong> <br>
-                    <svg width="50" height="50" viewBox="0 0 24 24" fill="none" stroke="#0056b3" stroke-width="2" aria-hidden="true" style="margin: 10px 0;">
-                        <circle cx="12" cy="12" r="10"></circle>
-                        <polyline points="12 6 12 12 16 14"></polyline>
-                    </svg><br>
-                    Ein minimalistisches Uhren Symbol. Es repräsentiert das Kernkonzept des Zeitmanagements.
-                </li>
-                <li><strong>3. Hörmarke:</strong> <br>
-                    <audio controls style="margin: 10px 0;">
-                        <source src="https://actions.google.com/sounds/v1/alarms/beep_short.ogg" type="audio/ogg">
-                        Dein Browser unterstützt kein Audio.
-                    </audio><br>
-                    Ein kurzes Doppelbeep. Dies ist das akustische Signal, welches das Ende eines Arbeitsintervalles markiert.
-                </li>
-            </ul>
+    <h2>Markenformen</h2>
+    <p>FocusFlow verwendet drei unterschiedliche Markenformen: eine Wortmarke, eine Bildmarke und eine Klangmarke. Die Kombination aus Logo und Schriftzug im Kopfbereich der Website ist eine Wortbildmarke; sie wird nicht gesondert gezählt, da sie aus Wort- und Bildmarke zusammengesetzt ist.</p>
 
-            <h2>Urheberrecht & Lizenzen</h2>
-            <p>Die korrekte Ausweisung von Verwertungsrechten ist für uns ein wichtiger Standart. Nachfolgend finden Sie die Dokumentation aller verwendeten Medien:</p>
-            <table style="width: 100%; border-collapse: collapse; margin-top: 10px;" border="1">
-                <tr>
-                    <th style="padding: 8px; background: #eee;">Medienart</th>
-                    <th style="padding: 8px; background: #eee;">Quelle / Urheber</th>
-                    <th style="padding: 8px; background: #eee;">Lizenz / Nutzungsrecht</th>
-                </tr>
-                <tr>
-                    <td style="padding: 8px;">Bildmarke (Grafik)</td>
-                    <td style="padding: 8px;">Feather Icons</td>
-                    <td style="padding: 8px;">MIT License (freie kommerzielle Nutzung)</td>
-                </tr>
-                <tr>
-                    <td style="padding: 8px;">Hörmarke (Sound)</td>
-                    <td style="padding: 8px;">Google Sound Library</td>
-                    <td style="padding: 8px;">CC0 (Creative Commons Zero)</td>
-                </tr>
-                <tr>
-                    <td style="padding: 8px;">Schriftarten</td>
-                    <td style="padding: 8px;">System Fonts (Apple/Windows)</td>
-                    <td style="padding: 8px;">Royalty-Free</td>
-                </tr>
-                <tr>
-                    <td style="padding: 8px;">Texte & Quellcode</td>
-                    <td style="padding: 8px;">FocusFlow Software GmbH</td>
-                    <td style="padding: 8px;">Alle Rechte vorbehalten</td>
-                </tr>
-            </table>
-        </section>
-    </main>
+    <h3>1. Wortmarke „FocusFlow“</h3>
+    <div class="mark-demo"><span class="wordmark" lang="en">FocusFlow</span></div>
+    <p>Die Bezeichnung setzt sich aus <span lang="en">„Focus“</span> und <span lang="en">„Flow“</span> zusammen. Flow bezeichnet den Zustand vollständiger Vertiefung in eine Tätigkeit, den die Anwendung fördern soll. Als Wortneuschöpfung ist die Bezeichnung nicht rein beschreibend und weist daher ausreichende Unterscheidungskraft auf (§ 4 Abs. 1 Z 3 MSchG).</p>
 
-    <footer>
-        <nav aria-label="Rechtliche Navigation">
-            <a href="lizenz.html">Lizenz</a>
-            <a href="datenschutz.html">Datenschutz</a>
-            <a href="impressum.html">Impressum</a>
-            <a href="barrierefreiheit.html">Barrierefreiheit</a>
-        </nav>
+    <h3>2. Bildmarke</h3>
+    <div class="mark-demo">
+      <img src="assets/logo.svg" width="96" height="96"
+           alt="Bildmarke von FocusFlow: ein blauer, zu drei Vierteln geschlossener Ring, durch den eine türkise Welle verläuft, die in einem blauen Punkt endet.">
+    </div>
+    <p>Der offene Ring symbolisiert den ablaufenden Timer, die Welle den Arbeitsfluss und der Punkt das Ziel, auf das sich die Konzentration richtet. Die Farben sind Blau (#0b5cad) und Türkis (#0f766e). Die Grafik wurde mit KI-Unterstützung erstellt und vom Team ausgewählt.</p>
+
+    <h3>3. Klangmarke</h3>
+    <audio controls preload="none" aria-label="Klangmarke von FocusFlow" aria-describedby="klang-text">
+      <source src="assets/klangmarke.wav" type="audio/wav">
+      Ihr Browser kann diese Audiodatei nicht abspielen. <a href="assets/klangmarke.wav">Klangmarke herunterladen (WAV)</a>.
+    </audio>
+    <p id="klang-text">Die Klangmarke besteht aus einem Gleitton von E5 nach H5, einem anschließenden Glockenton E6 und einem Schlusston H5. Die Gesamtdauer beträgt etwa eine Sekunde, die Tonfolge enthält keine Sprache. In der Anwendung kennzeichnet sie das Ende einer Fokusphase. Die Tonfolge wurde mit einem KI-generierten Python-Skript synthetisch erzeugt (<a href="assets/klangmarke.py">Erzeugungsskript</a>).</p>
+
+    <h2>Nizza-Klassifikation</h2>
+    <div class="table-wrap" role="region" aria-labelledby="nizza-caption" tabindex="0">
+      <table>
+        <caption id="nizza-caption">Zuordnung der Marken zu den Klassen der Nizza-Klassifikation</caption>
+        <thead>
+          <tr><th scope="col">Klasse</th><th scope="col">Waren / Dienstleistungen</th><th scope="col">Begründung</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>9</td>
+            <td>Herunterladbare Computersoftware; Software zur Zeitplanung und zum Sperren von Websites</td>
+            <td>FocusFlow wird als Desktop-Anwendung heruntergeladen und installiert.</td>
+          </tr>
+          <tr>
+            <td>42</td>
+            <td>Bereitstellung nicht herunterladbarer Software online (SaaS); Aktualisierung und Wartung von Software</td>
+            <td>Die Synchronisierung der Statistiken und die laufende Aktualisierung sind Dienstleistungen zur Anwendung.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Die Anmeldung beschränkt sich auf tatsächlich genutzte Klassen. Wird eine Marke fünf Jahre lang nicht benutzt, kann ihre Löschung beantragt werden (Benutzungszwang).</p>
+
+    <h2>Prüfung auf ältere Markenrechte</h2>
+    <p>Vor der Veröffentlichung wurde in <strong>TMview</strong>, <strong>EUIPO eSearch plus</strong>, im <strong>Madrid Monitor</strong> der WIPO und im österreichischen Markenregister (<strong>see.ip</strong>) recherchiert.</p>
+    <ul>
+      <li><strong>Wortwahl:</strong> <span class="todo">[TODO: Recherchedatum und Ergebnis für „FocusFlow“ in AT/EU, Klassen 9 und 42, eintragen]</span> Außerhalb der EU bestehen ähnliche Marken: im Vereinigten Königreich „FocusFlow Planner“ (UK00004250357, Klasse 9) und in den USA „FOCUSFLOW“ (Reg.-Nr. 8270435, Klasse 35). Aufgrund des Schutzlandprinzips entfalten diese Rechte keine Wirkung in Österreich oder der EU. Vor einer Expansion in diese Märkte ist eine erneute Prüfung erforderlich.</li>
+      <li><strong>Bildwahl:</strong> Das Logo enthält keine fremden Icons oder Vorlagen. <span class="todo">[TODO: Ergebnis der Bildsuche in TMview eintragen]</span></li>
+      <li><strong>Farbwahl:</strong> Eine abstrakte Farbmarke wird nicht beansprucht. Blau- und Türkistöne sind im Softwarebereich verbreitet; eine entgegenstehende Farbmarke in den Klassen 9 oder 42 wurde nicht festgestellt.</li>
+      <li><strong>Positions- und Formwahl:</strong> Das Logo wird an der üblichen Stelle im Kopfbereich verwendet. Es wird weder eine feste Position auf einem Produkt noch eine dreidimensionale Form beansprucht, sodass kein Konflikt mit Positions- oder Formmarken besteht.</li>
+      <li><strong>Klangwahl:</strong> Die Tonfolge wurde synthetisch erzeugt und enthält keine fremden Samples oder Melodien.</li>
+    </ul>
+    <p>Die Marken sind derzeit nicht registriert. Das Zeichen ® wird daher nicht verwendet.</p>
+
+    <h2 id="medien">Urheberrecht und Lizenzen</h2>
+    <p>Sämtliche Medien werden vom eigenen Server ausgeliefert. Es werden keine Inhalte von Servern Dritter eingebunden (keine CDNs, Web-Fonts oder externen Bilddienste).</p>
+    <div class="notice">
+      <p><strong>Einsatz von KI:</strong> Quellcode, Grafiken, Animation und Klangmarke dieser Website wurden mit dem KI-Assistenten Claude (Anthropic) erstellt. Alle Inhalte wurden vom Team geprüft und ausgewählt.</p>
+      <p>Urheberrechtlich geschützt ist nach § 1 UrhG nur eine eigentümliche geistige Schöpfung eines Menschen. Ausschließlich KI-generierte Inhalte genießen daher in der Regel keinen Urheberrechtsschutz. Nach den Nutzungsbedingungen von Anthropic stehen etwaige Rechte an den Ergebnissen den Nutzer:innen zu; die Verwendung ist somit zulässig. Der Markenschutz setzt kein Urheberrecht voraus und bleibt davon unberührt.</p>
+    </div>
+    <div class="table-wrap" role="region" aria-labelledby="medien-caption" tabindex="0">
+      <table>
+        <caption id="medien-caption">Nachweis der Verwertungsrechte aller verwendeten Medien</caption>
+        <thead>
+          <tr><th scope="col">Medienart</th><th scope="col">Werk / Datei</th><th scope="col">Erstellt von</th><th scope="col">Rechtslage / Nutzungsrecht</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Grafik</td>
+            <td>Bildmarke (<code>assets/logo.svg</code>)</td>
+            <td>KI-generiert (Claude, Anthropic), vom Team ausgewählt</td>
+            <td>Kein Urheberrechtsschutz mangels menschlicher Schöpfung; Nutzungsrecht nach den Nutzungsbedingungen von Anthropic. Als Bildmarke markenrechtlich schützbar.</td>
+          </tr>
+          <tr>
+            <td>Bild (Illustration)</td>
+            <td>Arbeitsplatz-Illustration (<code>assets/illustration-arbeitsplatz.svg</code>)</td>
+            <td>KI-generiert (Claude, Anthropic)</td>
+            <td>Kein Urheberrechtsschutz mangels menschlicher Schöpfung; Nutzungsrecht nach den Nutzungsbedingungen von Anthropic.</td>
+          </tr>
+          <tr>
+            <td>Animation</td>
+            <td>Timer-Animation auf der Startseite (SVG/CSS)</td>
+            <td>KI-generiert (Claude, Anthropic)</td>
+            <td>Wie Illustration.</td>
+          </tr>
+          <tr>
+            <td>Sound</td>
+            <td>Klangmarke (<code>assets/klangmarke.wav</code>), erzeugt mit <code>assets/klangmarke.py</code></td>
+            <td>KI-generiertes Skript (Claude, Anthropic); synthetisch, ohne fremde Samples</td>
+            <td>Kein Urheberrechtsschutz mangels menschlicher Schöpfung; Nutzungsrecht nach den Nutzungsbedingungen von Anthropic. Als Klangmarke markenrechtlich schützbar.</td>
+          </tr>
+          <tr>
+            <td>Schriftarten</td>
+            <td>Systemschriften (z. B. Segoe UI, San Francisco, Roboto, Arial)</td>
+            <td>Hersteller der jeweiligen Betriebssysteme</td>
+            <td>Die Schriften werden weder eingebettet noch verbreitet, sondern vom Endgerät der Besucher:innen bereitgestellt. Eine gesonderte Lizenz ist nicht erforderlich.</td>
+          </tr>
+          <tr>
+            <td>Texte</td>
+            <td>Sämtliche Texte der Website</td>
+            <td>Team der FocusFlow Software GmbH</td>
+            <td>Schutz besteht, soweit eigene schöpferische Formulierungen des Teams vorliegen. Zitierte Gesetzestexte sind freie Werke (§ 7 UrhG).</td>
+          </tr>
+          <tr>
+            <td>Quellcode</td>
+            <td>HTML, CSS und JavaScript der Website</td>
+            <td>KI-generiert (Claude, Anthropic), vom Team geprüft und angepasst</td>
+            <td>Schutz als Computerprogramm (§ 40a UrhG) nur, soweit eigene schöpferische Anpassungen des Teams vorliegen; Nutzungsrecht nach den Nutzungsbedingungen von Anthropic.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <p><strong>FocusFlow Software GmbH</strong></p>
+        <p>Musterstraße 7, 1010 Wien · <a href="mailto:office@focusflow.example">office@focusflow.example</a></p>
+        <p class="footer-note">Fiktives Unternehmen, Übungsprojekt im Rahmen einer Lehrveranstaltung an der TU Wien. Bestellungen, Downloads und Formulare sind Demonstrationen (Mock-up); es werden keine Daten übertragen.</p>
         <p>© 2026 FocusFlow Software GmbH</p>
-    </footer>
-
+      </div>
+      <nav aria-label="Rechtliches">
+        <ul>
+          <li><a href="lizenz.html">Lizenz (EULA)</a></li>
+          <li><a href="datenschutz.html">Datenschutz</a></li>
+          <li><a href="impressum.html">Impressum</a></li>
+          <li><a href="barrierefreiheit.html">Barrierefreiheit</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
 </body>
 </html>

@@ -1,166 +1,98 @@
 <!DOCTYPE html>
 <html lang="de">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>FocusFlow | Deine Productivity App</title>
-    <style>
-        /* CSS Reset und Barrierefreiheit-Basics */
-        :root {
-            --bg-color: #fdfdfd;
-            --text-color: #121212;
-            --primary-color: #0056b3; /* Dunkles Blau für hohen Kontrast (WCAG AA) */
-            --focus-color: #ffaa00;
-        }
-
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-            background-color: var(--bg-color);
-            color: var(--text-color);
-            line-height: 1.6;
-            margin: 0;
-            padding: 0;
-        }
-
-        /* Skip-Link für Screenreader (Gibt extra Punkte bei Barrierefreiheit!) */
-        .skip-link {
-            position: absolute;
-            top: -40px;
-            left: 0;
-            background: var(--focus-color);
-            color: #000;
-            padding: 8px;
-            z-index: 100;
-            text-decoration: none;
-            font-weight: bold;
-        }
-        .skip-link:focus {
-            top: 0;
-        }
-
-        /* Fokus-Rahmen für Tastaturnavigation (Pflicht für WCAG) */
-        a:focus, button:focus {
-            outline: 3px solid var(--focus-color);
-            outline-offset: 2px;
-        }
-
-        header {
-            background-color: #eee;
-            padding: 1rem 2rem;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            border-bottom: 2px solid #ccc;
-        }
-
-        nav ul {
-            list-style: none;
-            display: flex;
-            gap: 1.5rem;
-            margin: 0;
-            padding: 0;
-        }
-
-        nav a {
-            text-decoration: none;
-            color: var(--primary-color);
-            font-weight: bold;
-        }
-
-        nav a:hover {
-            text-decoration: underline;
-        }
-
-        main {
-            max-width: 800px;
-            margin: 2rem auto;
-            padding: 0 1rem;
-        }
-
-        .hero {
-            text-align: center;
-            padding: 3rem 0;
-        }
-
-        .btn {
-            display: inline-block;
-            background-color: var(--primary-color);
-            color: #fff;
-            padding: 10px 20px;
-            text-decoration: none;
-            border-radius: 5px;
-            font-weight: bold;
-            margin-top: 1rem;
-        }
-
-        .btn:hover {
-            background-color: #004494;
-        }
-
-        footer {
-            background-color: #121212;
-            color: #fff;
-            text-align: center;
-            padding: 1.5rem;
-            margin-top: 3rem;
-        }
-
-        footer a {
-            color: #fff;
-            text-decoration: underline;
-            margin: 0 10px;
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Erklärung zur Barrierefreiheit | FocusFlow</title>
+  <meta name="description" content="Erklärung zur Barrierefreiheit der FocusFlow-Website nach WCAG 2.2 AA.">
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
+  <a href="#inhalt" class="skip-link">Direkt zum Inhalt springen</a>
 
-    <!-- Barrierefreiheit: Skip to main content -->
-    <a href="#main-content" class="skip-link">Direkt zum Hauptinhalt springen.</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand">
+        <img src="assets/logo.svg" alt="" width="40" height="40">
+        <span>FocusFlow<span class="visually-hidden"> – zur Startseite</span></span>
+      </a>
+      <nav class="main-nav" aria-label="Hauptnavigation">
+        <ul>
+          <li><a href="index.html">Start</a></li>
+          <li><a href="index.html#shop">Shop</a></li>
+          <li><a href="about.html">Über uns</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
 
-    <header>
-        <div class="logo">
-            <strong>FocusFlow</strong>
-        </div>
-        <nav aria-label="Hauptnavigation">
-            <ul>
-                <li><a href="index.html" aria-current="page">Home</a></li>
-                <li><a href="about.html">About Us</a></li>
-                <li><a href="#shop">Shop</a></li>
-            </ul>
-        </nav>
-    </header>
+  <main id="inhalt" tabindex="-1">
 
-    <main id="main-content">
-        <section class="hero">
-            <h1>Erklärung zur Barrierefreiheit</h1>
-            <p>Informationen zur digitalen Zugänglichkeit unserer Anwendung.</p>
-        </section>
+    <div class="narrow">
+    <h1>Erklärung zur Barrierefreiheit</h1>
+    <p class="meta">Erstellt am 6. Dezember 2026</p>
+    <p class="lead">Die FocusFlow Software GmbH ist bemüht, ihre Website für alle Menschen zugänglich zu gestalten. Diese Erklärung gilt für den Webshop von FocusFlow einschließlich aller hier verlinkten Seiten.</p>
 
-        <section style="padding-bottom: 2rem;">
-            <h2>Stand der Vereinbarkeit</h2>
-            <p>Digitale Barrierefreiheit bedeutet, dass alle Menschen unsere Webseite nutzen können, unabhängig von einer Beeinträchtigung. Diese Webseite ist weitgehend mit den Anforderungen der WCAG 2.1 AA vereinbar, welche auch als Basis für das kommende Barrierefreiheitsgesetz für den privaten Sektor dienen. Zur überprüfung der Barrierefreiheit haben wir das WAVE sowie automatisierte Lighthouse Tests genutzt.</p>
-            
-            <h2>Masßnahmen & nicht barrierefreie Inhalte</h2>
-            <ul>
-                <li><strong>Struktur:</strong> Wir nutzen eine klare Überschriftenstruktur (H1 bis H3).</li>
-                <li><strong>Tastaturzugänglichkeit:</strong> Interaktive Elemente verfügen über sichtbare Fokus Stile bei der Tastaturnutzung.</li>
-                <li><strong>Fehlermeldungen:</strong> Es kann vorkommen, dass Formular Fehlermeldungen noch nicht bei allen Screenreadern automatisch fokussiert werden. Dies stellt eine aktuelle Unvereinbarkeit dar.</li>
-            </ul>
+    <h2>Rechtsgrundlagen</h2>
+    <p>Seit 28. Juni 2025 gilt in Österreich das Barrierefreiheitsgesetz (BaFG), unter anderem für Dienstleistungen im elektronischen Geschäftsverkehr. Es stützt sich auf die harmonisierte Norm EN 301 549, die auf die WCAG 2.1 Stufe AA verweist. Diese Website orientiert sich an der aktuelleren Fassung <strong>WCAG 2.2 Stufe AA</strong>.</p>
+    <p>Als Kleinstunternehmen (weniger als 10 Beschäftigte und Jahresumsatz unter 2 Millionen Euro) ist die FocusFlow Software GmbH von den Pflichten des BaFG für Dienstleistungen ausgenommen. Die Anforderungen werden dennoch freiwillig umgesetzt.</p>
 
-            <h2>Feedback-Mechanismus</h2>
-            <p>Ein verpflichtender Bestandteil des Barrierefreiheitsgesetzes ist ein Feedback-Mechanismus. Sollten Ihnen Barrieren auffallen, kontaktieren Sie uns bitte über das Formular im Impressum.</p>
-        </section>
-    </main>
+    <h2>Stand der Vereinbarkeit</h2>
+    <p>Diese Website ist mit den WCAG 2.2 Stufe AA <strong>teilweise vereinbar</strong>. Die Ausnahmen sind im folgenden Abschnitt aufgeführt.</p>
 
-    <footer>
-        <nav aria-label="Rechtliche Navigation">
-            <a href="lizenz.html">Lizenz</a>
-            <a href="datenschutz.html">Datenschutz</a>
-            <a href="impressum.html">Impressum</a>
-            <a href="barrierefreiheit.html">Barrierefreiheit</a>
-        </nav>
+    <h2>Nicht barrierefreie Inhalte</h2>
+    <ul>
+      <li><strong>Zahlungsseite:</strong> Die Zahlung erfolgt auf der Seite des Zahlungsdienstleisters. Dabei handelt es sich um einen Inhalt Dritter, der nicht von uns geprüft werden kann (im Mock-up nicht angebunden).</li>
+      <li><strong>Rechtstexte:</strong> Lizenzvereinbarung und Datenschutzerklärung enthalten Fachbegriffe. Eine Fassung in Leichter Sprache ist derzeit nicht verfügbar und in Ausarbeitung.</li>
+    </ul>
+
+    <h2>Umgesetzte Maßnahmen</h2>
+    <ul>
+      <li>Klare Überschriftenstruktur (H1 bis H3), Landmarks und Link zum direkten Sprung zum Inhalt</li>
+      <li>Vollständige Bedienbarkeit per Tastatur mit gut sichtbarem Fokusrahmen (Kontrast mindestens 3:1)</li>
+      <li>Textkontrast von mindestens 4,5:1</li>
+      <li>Darstellung ohne Informationsverlust bei 400 % Zoom bzw. 320 Pixel Breite</li>
+      <li>Textalternativen für Bilder, Grafiken und die Klangmarke</li>
+      <li>Sichtbar beschriftete Formularfelder mit Autovervollständigung; bei Eingabefehlern wird eine Fehlerübersicht angezeigt und automatisch fokussiert</li>
+      <li>Pausierbare Animation, die bei aktivierter Einstellung „Bewegung reduzieren“ nicht automatisch startet</li>
+      <li>Bedienelemente mit einer Mindestgröße von 24 × 24 Pixel</li>
+      <li>Einheitliche Navigation; die Kontaktmöglichkeit befindet sich auf jeder Seite an derselben Stelle</li>
+      <li>Keine Zeitbeschränkungen und keine CAPTCHAs</li>
+    </ul>
+
+    <h2>Erstellung dieser Erklärung</h2>
+    <p>Die Erklärung beruht auf einer Selbstbewertung vom 6. Dezember 2026. Durchgeführt wurden automatisierte Tests mit WAVE, axe DevTools und Lighthouse, eine Prüfung der Bedienung ausschließlich per Tastatur, Tests mit den Screenreadern NVDA (Windows) und VoiceOver (macOS) sowie Prüfungen bei 200 % und 400 % Zoom und der Farbkontraste.</p>
+
+    <h2>Feedback und Kontakt</h2>
+    <p>Barrieren auf dieser Website oder den Bedarf an Inhalten in alternativer Form können Sie an <a href="mailto:barrierefreiheit@focusflow.example">barrierefreiheit@focusflow.example</a> oder über das <a href="kontakt.html?thema=barriere">Kontaktformular (Thema „Barriere melden“)</a> mitteilen. Wir antworten innerhalb von 14 Tagen.</p>
+
+    <h2>Durchsetzungsverfahren</h2>
+    <p>Bei unbefriedigender Antwort können Sie sich an das Sozialministeriumservice wenden. Es ist die Marktüberwachungsbehörde nach dem BaFG und führt zudem Schlichtungsverfahren nach dem Bundes-Behindertengleichstellungsgesetz durch:</p>
+    <p>Sozialministeriumservice, Babenbergerstraße 5, 1010 Wien<br><a href="https://www.sozialministeriumservice.at">www.sozialministeriumservice.at</a></p>
+    </div>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <p><strong>FocusFlow Software GmbH</strong></p>
+        <p>Musterstraße 7, 1010 Wien · <a href="mailto:office@focusflow.example">office@focusflow.example</a></p>
+        <p class="footer-note">Fiktives Unternehmen, Übungsprojekt im Rahmen einer Lehrveranstaltung an der TU Wien. Bestellungen, Downloads und Formulare sind Demonstrationen (Mock-up); es werden keine Daten übertragen.</p>
         <p>© 2026 FocusFlow Software GmbH</p>
-    </footer>
-
+      </div>
+      <nav aria-label="Rechtliches">
+        <ul>
+          <li><a href="lizenz.html">Lizenz (EULA)</a></li>
+          <li><a href="datenschutz.html">Datenschutz</a></li>
+          <li><a href="impressum.html">Impressum</a></li>
+          <li><a href="barrierefreiheit.html" aria-current="page">Barrierefreiheit</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
 </body>
 </html>

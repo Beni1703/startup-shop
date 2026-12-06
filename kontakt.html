@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kontakt | FocusFlow</title>
+  <meta name="description" content="Kontaktieren Sie FocusFlow per E-Mail, Telefon oder Kontaktformular.">
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a href="#inhalt" class="skip-link">Direkt zum Inhalt springen</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand">
+        <img src="assets/logo.svg" alt="" width="40" height="40">
+        <span>FocusFlow<span class="visually-hidden"> – zur Startseite</span></span>
+      </a>
+      <nav class="main-nav" aria-label="Hauptnavigation">
+        <ul>
+          <li><a href="index.html">Start</a></li>
+          <li><a href="index.html#shop">Shop</a></li>
+          <li><a href="about.html">Über uns</a></li>
+          <li><a href="kontakt.html" aria-current="page">Kontakt</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="inhalt" tabindex="-1">
+
+    <h1>Kontakt</h1>
+    <p class="lead">Für Fragen zur Anwendung, zu Bestellungen oder zur Meldung von Barrieren auf dieser Website stehen wir Ihnen zur Verfügung. Anfragen beantworten wir in der Regel innerhalb von zwei Werktagen.</p>
+
+    <div class="two-col" style="align-items:start">
+      <div>
+        <h2>Kontaktdaten</h2>
+        <dl class="facts">
+          <dt>E-Mail</dt><dd><a href="mailto:office@focusflow.example">office@focusflow.example</a></dd>
+          <dt>Telefon</dt><dd><a href="tel:+4312345678">+43 1 234 56 78</a><br><span class="meta">Montag bis Freitag, 9 bis 16 Uhr</span></dd>
+          <dt>Adresse</dt><dd>FocusFlow Software GmbH<br>Musterstraße 7<br>1010 Wien, Österreich</dd>
+        </dl>
+        <p>Barrieren auf dieser Website können Sie an <a href="mailto:barrierefreiheit@focusflow.example">barrierefreiheit@focusflow.example</a> oder über das Kontaktformular melden.</p>
+      </div>
+
+      <div class="card">
+        <h2 id="formular-titel">Kontaktformular</h2>
+        <form id="kontaktformular" data-validate aria-labelledby="formular-titel"
+              data-success="Vielen Dank für Ihre Nachricht. Hinweis: Es handelt sich um eine Demonstration, die Nachricht wurde nicht versendet.">
+          <div class="error-summary" tabindex="-1" hidden></div>
+
+          <div class="field">
+            <label for="name">Name <span class="required">(Pflichtfeld)</span></label>
+            <input type="text" id="name" name="name" autocomplete="name"
+                   aria-describedby="name-error" data-error="Bitte geben Sie Ihren Namen ein.">
+            <p id="name-error" class="error-msg"></p>
+          </div>
+
+          <div class="field">
+            <label for="email">E-Mail-Adresse <span class="required">(Pflichtfeld)</span></label>
+            <input type="email" id="email" name="email" autocomplete="email"
+                   aria-describedby="email-error" data-error="Bitte geben Sie Ihre E-Mail-Adresse ein."
+                   data-error-format="Bitte geben Sie eine gültige E-Mail-Adresse ein, zum Beispiel name@beispiel.at.">
+            <p id="email-error" class="error-msg"></p>
+          </div>
+
+          <div class="field">
+            <label for="thema">Thema <span class="optional">(optional)</span></label>
+            <select id="thema" name="thema">
+              <option value="allgemein">Allgemeine Anfrage</option>
+              <option value="bestellung">Bestellung und Lizenz</option>
+              <option value="support">Technischer Support</option>
+              <option value="barriere">Barriere melden</option>
+              <option value="datenschutz">Datenschutz</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="nachricht">Nachricht <span class="required">(Pflichtfeld)</span></label>
+            <textarea id="nachricht" name="nachricht" rows="6"
+                      aria-describedby="nachricht-error" data-error="Bitte geben Sie eine Nachricht ein."></textarea>
+            <p id="nachricht-error" class="error-msg"></p>
+          </div>
+
+          <p class="hint">Ihre Angaben werden ausschließlich zur Bearbeitung Ihrer Anfrage verwendet und 6 Monate nach deren Abschluss gelöscht. Weitere Informationen enthält die <a href="datenschutz.html">Datenschutzerklärung</a>.</p>
+          <button type="submit" class="btn">Nachricht senden</button>
+          <p class="status" role="status"></p>
+        </form>
+      </div>
+    </div>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <p><strong>FocusFlow Software GmbH</strong></p>
+        <p>Musterstraße 7, 1010 Wien · <a href="mailto:office@focusflow.example">office@focusflow.example</a></p>
+        <p class="footer-note">Fiktives Unternehmen, Übungsprojekt im Rahmen einer Lehrveranstaltung an der TU Wien. Bestellungen, Downloads und Formulare sind Demonstrationen (Mock-up); es werden keine Daten übertragen.</p>
+        <p>© 2026 FocusFlow Software GmbH</p>
+      </div>
+      <nav aria-label="Rechtliches">
+        <ul>
+          <li><a href="lizenz.html">Lizenz (EULA)</a></li>
+          <li><a href="datenschutz.html">Datenschutz</a></li>
+          <li><a href="impressum.html">Impressum</a></li>
+          <li><a href="barrierefreiheit.html">Barrierefreiheit</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

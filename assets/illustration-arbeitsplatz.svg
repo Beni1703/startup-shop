@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360" role="img" aria-labelledby="t">
+  <title id="t">Illustration eines aufgeräumten Arbeitsplatzes mit Fokus-Timer</title>
+  <!-- KI-generiert (Claude, Anthropic) -->
+  <rect width="480" height="360" rx="24" fill="#e6eef9"/>
+  <!-- Fenster -->
+  <rect x="300" y="36" width="132" height="104" rx="10" fill="#fff"/>
+  <path d="M366 36v104M300 88h132" stroke="#c9d6ea" stroke-width="6"/>
+  <circle cx="404" cy="62" r="12" fill="#ffd166"/>
+  <!-- Tisch -->
+  <rect x="24" y="268" width="432" height="16" rx="8" fill="#16202f"/>
+  <rect x="60" y="284" width="14" height="60" fill="#16202f"/>
+  <rect x="406" y="284" width="14" height="60" fill="#16202f"/>
+  <!-- Laptop -->
+  <rect x="110" y="128" width="210" height="132" rx="12" fill="#16202f"/>
+  <rect x="122" y="140" width="186" height="108" rx="6" fill="#f6f7fb"/>
+  <circle cx="215" cy="194" r="36" fill="none" stroke="#dbe3ef" stroke-width="9"/>
+  <path d="M215 158 A36 36 0 1 1 179 194" fill="none" stroke="#0b5cad" stroke-width="9" stroke-linecap="round"/>
+  <text x="215" y="200" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#16202f">18:42</text>
+  <path d="M92 260h246l-14 10H106z" fill="#33415c"/>
+  <!-- Tasse -->
+  <rect x="352" y="222" width="40" height="46" rx="8" fill="#0f766e"/>
+  <path d="M392 232h8a10 10 0 0 1 0 20h-8" fill="none" stroke="#0f766e" stroke-width="6"/>
+  <path d="M362 210c-6-8 6-12 0-20M378 210c-6-8 6-12 0-20" fill="none" stroke="#8aa0bd" stroke-width="3" stroke-linecap="round"/>
+  <!-- Pflanze -->
+  <path d="M58 268l6-38h36l6 38z" fill="#c2410c"/>
+  <path d="M82 230c-4-30-28-40-36-34 4 18 18 30 36 34zM82 230c2-34 26-48 36-42-2 20-16 36-36 42zM82 230c0-26-6-46-2-60 10 12 10 40 2 60z" fill="#3f8f4f"/>
+  <!-- Notizbuch -->
+  <rect x="334" y="252" width="70" height="14" rx="3" fill="#ffd166" transform="rotate(-4 369 259)"/>
+</svg>

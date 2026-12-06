@@ -1,208 +1,183 @@
 <!DOCTYPE html>
 <html lang="de">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>FocusFlow | Deine Productivity App</title>
-    <style>
-        /* CSS Reset und Barrierefreiheit-Basics */
-        :root {
-            --bg-color: #fdfdfd;
-            --text-color: #121212;
-            --primary-color: #0056b3; /* Dunkles Blau für hohen Kontrast (WCAG AA) */
-            --focus-color: #ffaa00;
-        }
-
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-            background-color: var(--bg-color);
-            color: var(--text-color);
-            line-height: 1.6;
-            margin: 0;
-            padding: 0;
-        }
-
-        /* Skip-Link für Screenreader (Gibt extra Punkte bei Barrierefreiheit!) */
-        .skip-link {
-            position: absolute;
-            top: -40px;
-            left: 0;
-            background: var(--focus-color);
-            color: #000;
-            padding: 8px;
-            z-index: 100;
-            text-decoration: none;
-            font-weight: bold;
-        }
-        .skip-link:focus {
-            top: 0;
-        }
-
-        /* Fokus-Rahmen für Tastaturnavigation (Pflicht für WCAG) */
-        a:focus, button:focus {
-            outline: 3px solid var(--focus-color);
-            outline-offset: 2px;
-        }
-
-        header {
-            background-color: #eee;
-            padding: 1rem 2rem;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            border-bottom: 2px solid #ccc;
-        }
-
-        nav ul {
-            list-style: none;
-            display: flex;
-            gap: 1.5rem;
-            margin: 0;
-            padding: 0;
-        }
-
-        nav a {
-            text-decoration: none;
-            color: var(--primary-color);
-            font-weight: bold;
-        }
-
-        nav a:hover {
-            text-decoration: underline;
-        }
-
-        main {
-            max-width: 800px;
-            margin: 2rem auto;
-            padding: 0 1rem;
-        }
-
-        .hero {
-            text-align: center;
-            padding: 3rem 0;
-        }
-
-        .btn {
-            display: inline-block;
-            background-color: var(--primary-color);
-            color: #fff;
-            padding: 10px 20px;
-            text-decoration: none;
-            border-radius: 5px;
-            font-weight: bold;
-            margin-top: 1rem;
-        }
-
-        .btn:hover {
-            background-color: #004494;
-        }
-
-        footer {
-            background-color: #121212;
-            color: #fff;
-            text-align: center;
-            padding: 1.5rem;
-            margin-top: 3rem;
-        }
-
-        footer a {
-            color: #fff;
-            text-decoration: underline;
-            margin: 0 10px;
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pomodoro-Timer und Website-Blocker | FocusFlow</title>
+  <meta name="description" content="FocusFlow kombiniert einen Pomodoro-Timer mit einem Website-Blocker. Kostenlos testen oder Pro einmalig kaufen.">
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
+  <a href="#inhalt" class="skip-link">Direkt zum Inhalt springen</a>
 
-    <!-- Barrierefreiheit: Skip to main content -->
-    <a href="#main-content" class="skip-link">Direkt zum Hauptinhalt springen</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand">
+        <img src="assets/logo.svg" alt="" width="40" height="40">
+        <span>FocusFlow<span class="visually-hidden"> – zur Startseite</span></span>
+      </a>
+      <nav class="main-nav" aria-label="Hauptnavigation">
+        <ul>
+          <li><a href="index.html" aria-current="page">Start</a></li>
+          <li><a href="index.html#shop">Shop</a></li>
+          <li><a href="about.html">Über uns</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
 
-    <header>
-        <div class="logo">
-            <strong>FocusFlow</strong>
+  <main id="inhalt" tabindex="-1">
+
+    <section class="hero" aria-labelledby="titel">
+      <div>
+        <p class="badge">Pomodoro-Timer + Website-Blocker</p>
+        <h1 id="titel">Fokussiert arbeiten. Ohne Ablenkung.</h1>
+        <p class="lead">FocusFlow verbindet einen Pomodoro-Timer mit einem Website-Blocker. Während einer Fokusphase sind ablenkende Websites gesperrt. Die Anwendung richtet sich an Studierende, Freelancer und Beschäftigte im Homeoffice.</p>
+        <div class="actions">
+          <a href="#shop" class="btn">Zum Shop</a>
+          <a href="#so-gehts" class="btn btn--secondary">Funktionsweise</a>
         </div>
-        <nav aria-label="Hauptnavigation">
-            <ul>
-                <li><a href="index.html" aria-current="page">Home</a></li>
-                <li><a href="about.html">About Us</a></li>
-                <li><a href="#shop">Shop</a></li>
-            </ul>
-        </nav>
-    </header>
+      </div>
+      <img src="assets/illustration-arbeitsplatz.svg" width="480" height="360"
+           alt="Illustration: aufgeräumter Schreibtisch mit Laptop, auf dem ein Fokus-Timer läuft, daneben eine Tasse, ein Notizbuch und eine Pflanze.">
+    </section>
 
-    <main id="main-content">
-        <section class="hero">
-            <h1>Fokussiert arbeiten. Ohne Ablenkung.</h1>
-            <p>FocusFlow kombiniert einen minimalistischen Pomodoro-Timer mit einem zuverlässigen Website-Blocker für Ihren Arbeitsalltag.</p>
-            <a href="#shop" class="btn">Zur Pro-Version (14,99 €)</a>
-        </section>
+    <section aria-labelledby="funktionen">
+      <h2 id="funktionen">Funktionen</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Pomodoro-Timer</h3>
+          <p>Arbeitsintervalle von 25 Minuten mit anschließender Pause von 5 Minuten. Die Zeiten sind einstellbar, ein Benutzerkonto ist nicht erforderlich.</p>
+        </div>
+        <div class="card">
+          <h3>Website-Blocker</h3>
+          <p>Während einer Fokusphase sind die Websites gesperrt, die Sie zuvor in Ihre Sperrliste aufgenommen haben. <span class="meta">(Pro)</span></p>
+        </div>
+        <div class="card">
+          <h3>Statistiken</h3>
+          <p>Auswertung Ihrer Fokuszeiten nach Tagen und Wochen. Die Daten werden ausschließlich lokal auf Ihrem Gerät gespeichert. <span class="meta">(Pro)</span></p>
+        </div>
+        <div class="card">
+          <h3>Einmalkauf</h3>
+          <p>Die Basisversion ist kostenlos. Die Pro-Version erwerben Sie mit einer einmaligen Zahlung von 14,99 €, ein Abonnement ist nicht erforderlich.</p>
+        </div>
+      </div>
+    </section>
 
-        <section style="text-align: center; margin-bottom: 2.5rem;">
-            <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=800&q=80" 
-                 alt="Ein aufgeräumter Schreibtisch mit einem Laptop, einer Tasse Kaffee und einem Notizbuch" 
-                 style="max-width: 100%; height: auto; border-radius: 8px;">
-        </section>
+    <section aria-labelledby="so-gehts">
+      <h2 id="so-gehts">Ablauf einer Fokusphase</h2>
+      <div class="two-col">
+        <div class="timer-demo" data-timer-demo>
+          <figure>
+            <svg viewBox="0 0 160 160" width="220" height="220" role="img" aria-labelledby="ring-titel">
+              <title id="ring-titel">Animierter Fokus-Timer</title>
+              <circle cx="80" cy="80" r="60" fill="none" stroke="#dbe3ef" stroke-width="14"/>
+              <circle class="ring-progress" cx="80" cy="80" r="60" fill="none" stroke="#0b5cad" stroke-width="14"
+                      stroke-linecap="round" transform="rotate(-90 80 80)"/>
+              <text x="80" y="82" text-anchor="middle" font-size="28" font-weight="800" fill="#16202f">25:00</text>
+              <text x="80" y="104" text-anchor="middle" font-size="12" fill="#4a5568">Fokusphase</text>
+            </svg>
+            <figcaption>Animation: Darstellung des ablaufenden Timers während einer Fokusphase von 25 Minuten (beschleunigt).</figcaption>
+          </figure>
+          <p style="text-align:center"><button type="button" class="btn btn--secondary">Animation pausieren</button></p>
+        </div>
+        <div>
+          <ol class="steps">
+            <li>Sie wählen eine Aufgabe und starten den Timer.</li>
+            <li>Während der 25 Minuten sind die Websites auf Ihrer Sperrliste nicht erreichbar.</li>
+            <li>Am Ende der Fokusphase ertönt das FocusFlow-Signal und eine Pause von 5 Minuten beginnt.</li>
+          </ol>
+          <h3 id="signal">Das FocusFlow-Signal</h3>
+          <audio controls preload="none" aria-labelledby="signal" aria-describedby="signal-beschreibung">
+            <source src="assets/klangmarke.wav" type="audio/wav">
+            Ihr Browser kann diese Audiodatei nicht abspielen. <a href="assets/klangmarke.wav">Klangmarke herunterladen (WAV)</a>.
+          </audio>
+          <p id="signal-beschreibung" class="meta">Textbeschreibung: drei aufsteigende, glockenartige Töne mit einer Gesamtdauer von etwa einer Sekunde, ohne Sprache.</p>
+        </div>
+      </div>
+    </section>
 
-        <section id="features" style="margin-bottom: 3rem;">
-            <h2>Funktionen im Überblick</h2>
-            <ul>
-                <li><strong>Pomodoro-Timer:</strong> Strukturierte 25-Minuten-Arbeitsintervalle für maximale Konzentration.</li>
-                <li><strong>Website-Blocker:</strong> Sperrt ablenkende Social-Media-Plattformen während aktiver Fokus-Phasen.</li>
-                <li><strong>Transparentes Modell:</strong> Kein Abonnement. Einmaliger Kauf für dauerhafte Nutzung.</li>
-            </ul>
-        </section>
+    <section id="shop" aria-labelledby="shop-titel">
+      <h2 id="shop-titel">Webshop</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>FocusFlow Free</h3>
+          <p class="price">0,00 €<small>kostenlos, ohne Benutzerkonto</small></p>
+          <ul>
+            <li>Pomodoro-Timer</li>
+            <li>Lokale Nutzung ohne Registrierung</li>
+          </ul>
+          <button type="button" class="btn btn--secondary" data-mock-download="free-status">Kostenlos herunterladen</button>
+          <p id="free-status" class="status" role="status"></p>
+        </div>
 
-        <section id="shop" style="padding: 2rem 0; border-top: 2px solid #eee;">
-            <h2>Webshop – Wählen Sie Ihre Version</h2>
-            <div style="display: flex; flex-wrap: wrap; gap: 1.5rem; margin-top: 1.5rem;">
-                
-                <!-- Basis-Version -->
-                <div style="flex: 1; min-width: 260px; border: 1px solid #ccc; padding: 1.5rem; border-radius: 8px;">
-                    <h3>FocusFlow Free</h3>
-                    <p style="font-size: 1.5rem; font-weight: bold;">0,00 €</p>
-                    <ul>
-                        <li>Standard Pomodoro-Timer</li>
-                        <li>Lokal ohne Account nutzbar</li>
-                    </ul>
-                    <button type="button" class="btn" style="border:none; cursor:pointer; background-color: #555;" 
-                            onclick="alert('Download der kostenlosen Basis-Version gestartet (Mock-up).')">
-                        Kostenlos laden
-                    </button>
-                </div>
+        <div class="card card--featured">
+          <h3 id="pro-titel">FocusFlow Pro</h3>
+          <p class="price">14,99 €<small>inkl. 20 % USt., Einmalzahlung</small></p>
+          <ul>
+            <li>Alle Funktionen der Free-Version</li>
+            <li>Website-Blocker</li>
+            <li>Statistiken</li>
+          </ul>
 
-                <!-- Pro-Version -->
-                <div style="flex: 1; min-width: 260px; border: 2px solid #0056b3; padding: 1.5rem; border-radius: 8px; background: #f4f8fc;">
-                    <h3>FocusFlow Pro</h3>
-                    <p style="font-size: 1.5rem; font-weight: bold;">14,99 € <span style="font-size: 0.9rem; font-weight: normal;">(Einmalzahlung)</span></p>
-                    <ul>
-                        <li>Alle Funktionen der Free-Version</li>
-                        <li>Integrierter Website-Blocker</li>
-                        <li>Detaillierte Fokus-Statistiken</li>
-                    </ul>
-                    
-                    <!-- Clickwrap EULA Zustimmung -->
-                    <form onsubmit="alert('Vielen Dank für Ihren Kauf von FocusFlow Pro! (Hinweis: Dies ist ein gemockter Bestellvorgang)'); return false;">
-                        <div style="margin: 1rem 0;">
-                            <input type="checkbox" id="eula-check" required>
-                            <label for="eula-check">Ich akzeptiere die <a href="lizenz.html">Lizenzvereinbarung (EULA)</a> und die <a href="datenschutz.html">Datenschutzerklärung</a>.</label>
-                        </div>
-                        <button type="submit" class="btn" style="border:none; cursor:pointer;">Jetzt kaufen</button>
-                    </form>
-                </div>
+          <form id="bestellung" data-validate aria-labelledby="pro-titel"
+                data-success="Vielen Dank für Ihre Bestellung. Hinweis: Es handelt sich um eine Demonstration, es wurde keine Bestellung ausgelöst und nichts verrechnet.">
+            <div class="error-summary" tabindex="-1" hidden></div>
 
+            <div class="field">
+              <label for="bestell-email">E-Mail-Adresse <span class="required">(Pflichtfeld)</span></label>
+              <p id="bestell-email-hint" class="hint">An diese Adresse senden wir den Lizenzschlüssel und die Rechnung.</p>
+              <input type="email" id="bestell-email" name="email" autocomplete="email"
+                     aria-describedby="bestell-email-hint bestell-email-error"
+                     data-error="Bitte geben Sie Ihre E-Mail-Adresse ein."
+                     data-error-format="Bitte geben Sie eine gültige E-Mail-Adresse ein, zum Beispiel name@beispiel.at.">
+              <p id="bestell-email-error" class="error-msg"></p>
             </div>
-        </section>
-    </main>
 
-    <footer>
-        <nav aria-label="Rechtliche Navigation">
-            <a href="lizenz.html">Lizenz</a>
-            <a href="datenschutz.html">Datenschutz</a>
-            <a href="impressum.html">Impressum</a>
-            <a href="barrierefreiheit.html">Barrierefreiheit</a>
-        </nav>
+            <div class="check">
+              <input type="checkbox" id="eula" name="eula" aria-describedby="eula-error"
+                     data-error="Bitte akzeptieren Sie die Lizenzvereinbarung.">
+              <label for="eula">Ich akzeptiere die <a href="lizenz.html">Lizenzvereinbarung (EULA)</a>. <span class="required">(Pflichtfeld)</span></label>
+            </div>
+            <p id="eula-error" class="error-msg"></p>
+
+            <div class="check">
+              <input type="checkbox" id="ruecktritt" name="ruecktritt" aria-describedby="ruecktritt-error"
+                     data-error="Bitte bestätigen Sie den Hinweis zum Rücktrittsrecht.">
+              <label for="ruecktritt">Ich verlange ausdrücklich, dass die FocusFlow Software GmbH vor Ablauf der 14-tägigen Rücktrittsfrist mit der Bereitstellung des Lizenzschlüssels beginnt. Mir ist bekannt, dass ich dadurch mein Rücktrittsrecht verliere (§ 18 Abs. 1 Z 11 FAGG). <span class="required">(Pflichtfeld)</span></label>
+            </div>
+            <p id="ruecktritt-error" class="error-msg"></p>
+
+            <p class="hint">Informationen zur Verarbeitung Ihrer Daten finden Sie in der <a href="datenschutz.html">Datenschutzerklärung</a>.</p>
+            <button type="submit" class="btn">Zahlungspflichtig bestellen</button>
+            <p class="status" role="status"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <p><strong>FocusFlow Software GmbH</strong></p>
+        <p>Musterstraße 7, 1010 Wien · <a href="mailto:office@focusflow.example">office@focusflow.example</a></p>
+        <p class="footer-note">Fiktives Unternehmen, Übungsprojekt im Rahmen einer Lehrveranstaltung an der TU Wien. Bestellungen, Downloads und Formulare sind Demonstrationen (Mock-up); es werden keine Daten übertragen.</p>
         <p>© 2026 FocusFlow Software GmbH</p>
-    </footer>
-
+      </div>
+      <nav aria-label="Rechtliches">
+        <ul>
+          <li><a href="lizenz.html">Lizenz (EULA)</a></li>
+          <li><a href="datenschutz.html">Datenschutz</a></li>
+          <li><a href="impressum.html">Impressum</a></li>
+          <li><a href="barrierefreiheit.html">Barrierefreiheit</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
 </body>
 </html>
